@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "name": "@acme/monorepo",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:firstApp": "turbo dev --filter=\"{./apps/firstApp}...\"",
+    "dev:secondApp": "turbo dev --filter=\"{./apps/secondApp}...\"",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "build": "turbo build",
+    "build:firstApp": "turbo build --filter=\"...{./apps/firstApp}\"",
+    "build:secondApp": "turbo build --filter=\"...{./apps/secondApp}\""
+  },
+  "devDependencies": {
+    "turbo": "^2.5.6",
+    "typescript": "^5.9.2"
+  },
+  "prettier": {
+    "printWidth": 100,
+    "tabWidth": 2,
+    "singleQuote": true,
+    "trailingComma": "es5"
+  }
+}
